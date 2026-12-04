@@ -194,5 +194,4 @@ app.listen(PUERTO, () =>{
 });
 
 
-// no conozco su usario de git hub ing. para hacer con el login con el 
-// archivo que tenia que subir en github
+

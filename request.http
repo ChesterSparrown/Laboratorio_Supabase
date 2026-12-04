@@ -5,7 +5,7 @@ POST http://localhost:3001/usuarios
 Content-Type: application/json
 
 {
-    "nombre": "123446"
+    "nombre": "roxana veronica cancasi"
 }
 
 ###
