@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js';
 import express from 'express';
 import dotenv from 'dotenv';
-/*
+
 dotenv.config();
 
 const app = express();
@@ -40,7 +40,7 @@ app.get('/usuarios', async(req, res) => {
 
 });
 
-
+/*
 //obtener usuario por id /////////////////////////////////////////////
 app.get('/usuarios/:id', async (req, res) =>{
     const usuarioId = Number(req.params.id);
@@ -186,10 +186,9 @@ app.delete('/usuarios/:id', async (req, res) => {
 
 });
 
-
+*/
 ////// apartee /////////////////////////////////////
 app.listen(PUERTO, () =>{
     console.log(`escuchamos a aplicacion http://localhost:${PUERTO}`);
 });
 
-*/
