@@ -5,7 +5,7 @@ POST http://localhost:3001/usuarios
 Content-Type: application/json
 
 {
-    "nombre": "jose david"
+    "nombre": "123446"
 }
 
 ###
@@ -20,3 +20,6 @@ Content-Type: application/json
 {
     "nombre": "chester lopez perez"
 }
+
+###
+DELETE http://localhost:3001/usuarios/8

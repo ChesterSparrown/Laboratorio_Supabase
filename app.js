@@ -151,7 +151,7 @@ app.put('/usuarios/:id', async (req, res) => {
 
 });
 
-/*
+
 // eliminacion de usuario //////////////////////////////////
 app.delete('/usuarios/:id', async (req, res) => {
      const usuarioId = Number(req.params.id);
@@ -186,7 +186,7 @@ app.delete('/usuarios/:id', async (req, res) => {
 
 });
 
-*/
+
 
 ////// apartee /////////////////////////////////////
 app.listen(PUERTO, () =>{
