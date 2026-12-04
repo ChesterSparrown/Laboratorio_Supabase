@@ -7,3 +7,7 @@ Content-Type: application/json
 {
     "nombre": "Lopez paredes"
 }
+
+###
+
+GET http://localhost:3001/usuarios/2

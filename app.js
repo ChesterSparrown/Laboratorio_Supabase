@@ -40,7 +40,7 @@ app.get('/usuarios', async(req, res) => {
 
 });
 
-/*
+
 //obtener usuario por id /////////////////////////////////////////////
 app.get('/usuarios/:id', async (req, res) =>{
     const usuarioId = Number(req.params.id);
@@ -75,7 +75,7 @@ app.get('/usuarios/:id', async (req, res) =>{
     res.json(data);
 
 })
-*/
+
 
 // creacion de usuarios ///////////////////////////////////////////
 app.post('/usuarios', async (req, res) => {
