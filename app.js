@@ -75,7 +75,7 @@ app.get('/usuarios/:id', async (req, res) =>{
     res.json(data);
 
 })
-
+*/
 
 // creacion de usuarios ///////////////////////////////////////////
 app.post('/usuarios', async (req, res) => {
@@ -110,7 +110,7 @@ app.post('/usuarios', async (req, res) => {
 
     });
 
-
+/*
 // actualizar usuarios ///////////////////////////////////
 app.put('/usuarios/:id', async (req, res) => {
      const usuarioId = Number(req.params.id);
@@ -187,6 +187,7 @@ app.delete('/usuarios/:id', async (req, res) => {
 });
 
 */
+
 ////// apartee /////////////////////////////////////
 app.listen(PUERTO, () =>{
     console.log(`escuchamos a aplicacion http://localhost:${PUERTO}`);
