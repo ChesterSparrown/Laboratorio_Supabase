@@ -5,9 +5,18 @@ POST http://localhost:3001/usuarios
 Content-Type: application/json
 
 {
-    "nombre": "Lopez paredes"
+    "nombre": "jose david"
 }
 
 ###
 
-GET http://localhost:3001/usuarios/2
+GET http://localhost:3001/usuarios/3
+
+###
+
+PUT http://localhost:3001/usuarios/3
+Content-Type: application/json
+
+{
+    "nombre": "chester lopez perez"
+}

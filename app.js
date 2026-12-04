@@ -110,7 +110,7 @@ app.post('/usuarios', async (req, res) => {
 
     });
 
-/*
+
 // actualizar usuarios ///////////////////////////////////
 app.put('/usuarios/:id', async (req, res) => {
      const usuarioId = Number(req.params.id);
@@ -151,7 +151,7 @@ app.put('/usuarios/:id', async (req, res) => {
 
 });
 
-
+/*
 // eliminacion de usuario //////////////////////////////////
 app.delete('/usuarios/:id', async (req, res) => {
      const usuarioId = Number(req.params.id);
